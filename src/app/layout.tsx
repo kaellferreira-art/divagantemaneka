@@ -101,6 +101,15 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '2397405061113354');
 fbq('track', 'PageView');`}
         </Script>
+        <Script id="meta-pixel-contact" strategy="afterInteractive">
+          {`document.addEventListener('click',function(event){
+var link=event.target&&event.target.closest?event.target.closest('a'):null;
+if(!link)return;
+var href=link.getAttribute('href')||'';
+if(href.indexOf('api.whatsapp.com')===-1&&href.indexOf('wa.me')===-1&&href.indexOf('mailto:')!==0)return;
+if(typeof fbq==='function')fbq('track','Contact');
+});`}
+        </Script>
         <noscript>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
